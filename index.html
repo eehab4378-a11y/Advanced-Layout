@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Advanced HTML Layout">
+    <title>Advanced Layout</title>
+</head>
+
+<body>
+
+    <!-- HEADER  -->
+    <header>
+        <h1>Eslam Code</h1>
+
+        <nav>
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <input type="search" placeholder="Search...">
+    </header>
+
+
+        <!-- HERO -->
+        <section id="hero">
+            <figure>
+                <img src="photo.png" alt="Banner" width="300px" height="220px">
+                <figcaption>Learn Frontend Development Easily.</figcaption>
+            </figure>
+
+            <h2>Learn Frontend Development Easily</h2>
+            <button>Get Started</button>
+        </section>
+
+        <!-- ABOUT-->
+        <section id="about">
+            <h2>About Us</h2>
+            <p>We are a learing platform focused on frontend development skills</p>
+
+            <!-- Table -->
+            <table border="1">
+                <tr>
+                    <th>Skill</th>
+                    <th>Level</th>
+                </tr>
+                <tr>
+                    <td>HTML</td>
+                    <td>Advanced</td>
+                </tr>
+                <tr>
+                    <td>CSS</td>
+                    <td>Intermediate</td>
+                </tr>
+                <tr>
+                    <td>JavaScript</td>
+                    <td>Beginner</td>
+                </tr>
+            </table>
+            <br>
+   <!--FAQ-->
+   <details>
+        <summary>What is the platform?</summary>
+        <p>A learing hub for frontend development.</p>
+   </details>
+   <details>
+        <summary>Is it free?</summary>
+        <p>Yes, completely free to start.</p>
+   </details>
+   </section>
+  <br>
+
+   <!--Services-->
+   <section id="services">
+        <h2>Our Services</h2>
+  <div>
+    <article>
+        <h3>HTML Basics</h3>
+        <p>Learn structure of web pages.</p>
+    </article>
+
+    <article>
+        <h3>CSS Styling</h3>
+            <p>Make website beautiful.</p>
+    </article>
+
+    <article>
+        <h3>JavaScript</h3>
+        <p>Add interactivty.</p>
+    </article>
+
+    <article>
+        <h3>Prpjects</h3>
+        <p>Bulid real world apps.</p>
+    </article>
+  </div>
+   </section>
+
+  <section id="Layout">
+    <h2>Articles & Sidebar</h2>
+    <aside>
+        <h3>Categoroes</h3>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ul>
+        <h3>Latest Posts</h3>
+        <ul>
+            <li>Flexbox Guide</li>
+            <li>Grid Layout</li>
+            <li>Semantic HTML</li>
+        </ul>
+    </aside>
+    <main>
+        <article>
+        <h2>Understanding Semantic HTML</h2>
+
+        <figure>
+          <img src="photo1.png" alt="Article Image"  width="300" height="220">
+          <figcaption>Semantic HTML improves structure</figcaption>
+        </figure>
+
+        <p>
+          Semantic HTML helps search engines and developers understand the structure of a webpage.
+        </p>
+
+        <ul>
+          <li>Better SEO</li>
+          <li>Cleaner code</li>
+          <li>Accessibility</li>
+        </ul>
+      </article>
+    </main>
+    </section>
+
+   <!--Blog section-->
+   <section id="blog">
+      <h2>Latest Blog Posts</h2>
+
+    <article>
+      <img src="photo2.png" alt="Blog 1" width="280px" height="230">
+      <h3>HTML Tips</h3>
+      <p>Improve your HTML skills with these tips.</p>
+      <a href="#">Read More</a>
+    </article><br><br>
+
+    <article>
+      <img src="photo3.png" alt="Blog 2" width="280px" height="230">
+      <h3>CSS Tricks</h3>
+      <p>Make your design better with CSS tricks.</p>
+      <a href="#">Read More</a>
+    </article><br><br> 
+
+    <article>
+      <img src="photo4.png" alt="Blog 3" width="280px" height="230">
+      <h3>JavaScript Basics</h3>
+      <p>Start coding interactive websites.</p>
+      <a href="#">Read More</a>
+    </article>
+    </section><br>
+
+    <!--statistics section-->
+    <section id="stats">
+       <h2>Our Statistics</h2>
+
+    <div>
+      <div>
+        <h3>Clients</h3>
+        <p>100+</p>
+      </div><br>
+      
+      <div>
+        <h3>Projects</h3>
+        <p>250+</p>
+      </div><br>
+
+      <div>
+        <h3>Experience</h3>
+        <p>5 Years</p>
+      </div><br>
+
+      <div>
+        <h3>Awards</h3>
+        <p>50+</p>
+      </div><br>
+    </div>
+  </section>
+
+  <!--contact section-->
+  <section id="contact">
+    <h2>Contact Us</h2>
+
+    <form>
+      <label>Name:</label>
+      <input type="text" required /><br><br>
+
+      <label>Email:</label>
+      <input type="email" required /><br><br>
+
+      <label>Message:</label>
+      <textarea ></textarea><br><br>
+
+      <button type="submit">Send</button>
+    </form>
+  </section><br>
+  
+<hr>
+  <!--footer-->
+<footer>
+    <div>
+      <h3>About</h3>
+      <p>Frontend learning platform.</p>
+    </div>
+
+    <div>
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#blog">Blog</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h3>Social Media</h3>
+      <ul>
+        <li><a href="https://www.facebook.com/share/1ABveeEn6M/">Facebook</a></li>
+        <li><a href="https://www.instagram.com/eslvm_9?igsh=eWoydTkzbXZkYXBo">Instagram</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+            
+        
